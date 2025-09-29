@@ -6,7 +6,7 @@ import './App.css'
 function App() {
   const [count, setCount] = useState(0);
   const [post, SetPost] = useState([]);
-  const[loading,SetLoading]=userState(false)
+  const[loading,SetLoading]=useState(false)
 
   async function getData() {
     try {
